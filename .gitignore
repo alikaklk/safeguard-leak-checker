@@ -1,0 +1,12 @@
+# Next.js çöpleri
+node_modules/
+.next/
+out/
+
+# Go çöpleri
+*.exe
+*.exe~
+vendor/
+
+# Hassas veriler
+leaks.txt

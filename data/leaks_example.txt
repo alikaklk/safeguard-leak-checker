@@ -1,0 +1,4 @@
+test@example.com
+user123@gmail.com
+alikaklk@mail.com
+hacker@protonmail.com
